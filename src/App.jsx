@@ -2,7 +2,7 @@
 
 import { Route, Routes } from 'react-router'
 import Usuarios from './Components/Usuarios/Usuarios'
-import HomeScreen from './screens/HomeScreen'
+import HomeScreen from './Screens/HomeScreen'
 import LoginScreen from './Screens/LoginScreen'
 import ProductDetailScreen from './Screens/ProductDetailScreen'
 import NotFoundScreen from './Screens/NotFoundScreen'
